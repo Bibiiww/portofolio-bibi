@@ -5,7 +5,7 @@ import Projects from "@/app/components/projects";
 import { createPageMetadata } from "@/app/seo";
 
 export const metadata = createPageMetadata({
-  title: "Software Developer Portfolio",
+  title: "Wibi Laksono WIjaya Portfolio",
   description:
     "Wibi Laksono Wijaya is a computer science student at Universitas Gadjah Mada and software developer interested in backend systems, web development, and digital products.",
   path: "/",
