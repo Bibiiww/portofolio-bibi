@@ -1,6 +1,7 @@
 import Navbar from "@/app/components/navbar";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { profileImage, siteName, siteUrl } from "@/app/seo";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,47 +15,38 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Wibi Laksono Wijaya - Official Website",
+  title: {
+    default: "Wibi Laksono Wijaya | Software Developer",
+    template: "%s | Wibi Laksono Wijaya",
+  },
   description:
-    "A personal website managed by Wibi Laksono Wijaya. Contains portfolio, experiences, and contact information related to the works and professional activities of Wibi Laksono Wijaya.",
-  keywords: [
-    "Wibi",
-    "Wibi Laksono",
-    "Wibi Laksono Wijaya",
-    "Laksono",
-    "Wijaya",
-    "Laksono Wijaya",
-    "Wibi UGM",
-    "Wibi Laksono UGM",
-    "Wibi Laksono Wijaya UGM",
-    "UGM",
-    "Universitas Gadjah Mada",
-    "OmahTI",
-    "Wibi Laksono Wijaya OmahTI",
-    "Wibi OmahTI",
-    "OmahTI Learning Center",
-    "OmahTI Academy",
-  ],
+    "Portfolio of Wibi Laksono Wijaya, a computer science student and software developer at Universitas Gadjah Mada. Explore his experience, projects, and writing.",
   authors: [{ name: "Wibi Laksono Wijaya" }],
   creator: "Wibi Laksono Wijaya",
+  applicationName: siteName,
   icons: {
     icon: "/favicon.ico",
   },
   openGraph: {
-    title: "Wibi Laksono Wijaya - Official Website",
+    title: "Wibi Laksono Wijaya | Software Developer",
     description:
-      "Explore the portfolio and professional projects of Wibi Laksono Wijaya, a technology enthusiast from Universitas Gadjah Mada.",
-    url: "https://wibilaksono.vercel.app",
-    siteName: "Wibi Laksono Wijaya",
+      "Explore Wibi Laksono Wijaya's software engineering experience, selected projects, and writing.",
+    url: siteUrl,
+    siteName,
     type: "website",
     images: [
       {
-        url: "https://wibilaksono.vercel.app/bibi.png",
-        width: 1200,
-        height: 630,
+        url: profileImage,
         alt: "Wibi Laksono Wijaya",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wibi Laksono Wijaya | Software Developer",
+    description:
+      "Explore Wibi Laksono Wijaya's software engineering experience, selected projects, and writing.",
+    images: [profileImage],
   },
   robots: {
     index: true,
@@ -67,7 +59,7 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  metadataBase: new URL("https://wibilaksono.vercel.app"),
+  metadataBase: new URL(siteUrl),
 };
 
 export default function RootLayout({
@@ -85,24 +77,44 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Person",
-              name: "Wibi Laksono Wijaya",
-              url: "https://wibilaksono.vercel.app",
-              image: "https://wibilaksono.vercel.app/bibi.png",
-              sameAs: [
-                "https://www.linkedin.com/in/wibi-laksono-wijaya-4139672b6",
-                "https://github.com/WibiLaksono",
+              "@graph": [
+                {
+                  "@type": "WebSite",
+                  "@id": `${siteUrl}/#website`,
+                  url: siteUrl,
+                  name: siteName,
+                  alternateName: "Wibi Laksono",
+                  description: "Portfolio and writing by software developer Wibi Laksono Wijaya.",
+                  inLanguage: "en",
+                  publisher: { "@id": `${siteUrl}/#person` },
+                },
+                {
+                  "@type": "Person",
+                  "@id": `${siteUrl}/#person`,
+                  name: siteName,
+                  url: siteUrl,
+                  image: profileImage,
+                  jobTitle: "Software Developer",
+                  sameAs: [
+                    "https://www.linkedin.com/in/wibi-laksono-wijaya-b63404419",
+                    "https://github.com/Bibiiww",
+                    "https://www.instagram.com/ayabiiii_/",
+                  ],
+                  alumniOf: {
+                    "@type": "CollegeOrUniversity",
+                    name: "Universitas Gadjah Mada",
+                    url: "https://ugm.ac.id/",
+                  },
+                  knowsAbout: [
+                    "Software development",
+                    "Backend engineering",
+                    "Microservices",
+                    "Distributed tracing",
+                    "Web development",
+                  ],
+                },
               ],
-              jobTitle: "Software Developer",
-              alumniOf: {
-                "@type": "CollegeOrUniversity",
-                name: "Universitas Gadjah Mada",
-              },
-              worksFor: {
-                "@type": "Organization",
-                name: "OmahTI",
-              },
-            }),
+            }).replace(/</g, "\\u003c"),
           }}
         />
         <Navbar />

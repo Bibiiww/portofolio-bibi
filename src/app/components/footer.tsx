@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -9,6 +10,13 @@ export default function Footer() {
         I’m always open to discussing new projects, creative ideas, or
         opportunities to be part of your vision.
       </p>
+
+      <nav aria-label="Footer navigation" className="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+        <Link href="/about" className="transition-opacity hover:opacity-70">About</Link>
+        <Link href="/experience" className="transition-opacity hover:opacity-70">Experience</Link>
+        <Link href="/projects" className="transition-opacity hover:opacity-70">Projects</Link>
+        <Link href="/blog-list" className="transition-opacity hover:opacity-70">Blog</Link>
+      </nav>
 
       {/* Social Media Icons */}
       <div className="flex flex-row mt-10 gap-6 md:gap-8 lg:gap-10">
@@ -33,7 +41,7 @@ export default function Footer() {
         </div>
         <div className="relative group">
           <a
-            href="https://www.linkedin.com/in/wibi-wijaya-b63404419"
+            href="https://www.linkedin.com/in/wibi-laksono-wijaya-b63404419"
             target="_blank"
             rel="noopener noreferrer"
             className="flex justify-center bg-white hover:bg-gray-300 rounded-full p-2"

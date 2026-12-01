@@ -133,7 +133,7 @@ export default function Experience() {
       <div className="flex flex-col justify-between h-full py-10">
         {/* Skills */}
         <div>
-          <h1 className="font-bold text-lg uppercase tracking-wider">Skills</h1>
+          <h2 className="font-bold text-lg uppercase tracking-wider">Skills</h2>
           <div className="flex flex-wrap gap-2 mt-4">
             {skills.map((skill, i) => (
               <motion.span
@@ -153,7 +153,7 @@ export default function Experience() {
 
         {/* Education */}
         <div className="mt-10">
-          <h1 className="font-bold text-lg uppercase tracking-wider">Education</h1>
+          <h2 className="font-bold text-lg uppercase tracking-wider">Education</h2>
           <div className="flex flex-col gap-2 mt-4">
             {education.map((edu, i) => (
               <motion.div
@@ -197,7 +197,7 @@ export default function Experience() {
 
         {/* Organization */}
         <div className="mt-10">
-          <h1 className="font-bold text-lg uppercase tracking-wider">Organization</h1>
+          <h2 className="font-bold text-lg uppercase tracking-wider">Organization</h2>
           <div className="flex flex-col gap-2 mt-4">
             {organization.map((org, i) => (
               <motion.div
@@ -243,7 +243,7 @@ export default function Experience() {
 
         {/* Experience */}
         <div className="mt-10">
-          <h1 className="font-bold text-lg uppercase tracking-wider">Experience</h1>
+          <h2 className="font-bold text-lg uppercase tracking-wider">Experience</h2>
           <div className="flex flex-col gap-2 mt-4">
             {experience.map((exp, i) => (
               <motion.div

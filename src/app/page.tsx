@@ -2,6 +2,14 @@ import Experience from "@/app/components/experience";
 import Footer from "@/app/components/footer";
 import Hero from "@/app/components/hero";
 import Projects from "@/app/components/projects";
+import { createPageMetadata } from "@/app/seo";
+
+export const metadata = createPageMetadata({
+  title: "Software Developer Portfolio",
+  description:
+    "Wibi Laksono Wijaya is a computer science student at Universitas Gadjah Mada and software developer interested in backend systems, web development, and digital products.",
+  path: "/",
+});
 
 export default function Home() {
   return (
