@@ -57,6 +57,20 @@ export default function Experience() {
 
   const experience = [
     {
+      company: "Gadjah Mada University",
+      role: "Teaching Assistant for Basic Programming",
+      duration: "Odd Semester (2024, 2025, 2026)",
+      imageURL: "/Lambang-UGM.png",
+      ref: "https://dcse.ugm.ac.id/"
+    },
+    {
+      company: "Tokopedia | Bytedance",
+      role: "Backend Engineer Intern",
+      duration: "August 2025 - May 2026",
+      imageURL: "/tokopedia.jpeg",
+      ref: "https://www.tokopedia.com/",
+    },
+    {
       company: "Malam Apresiasi MIPA UGM 2024",
       role: "IT Staff",
       duration: "August 2024 - November 2024",
@@ -87,6 +101,7 @@ export default function Experience() {
   ];
 
   const skills = [
+    "Go Language",
     "HTML",
     "CSS",
     "JavaScript",

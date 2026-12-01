@@ -33,7 +33,7 @@ export default function Footer() {
         </div>
         <div className="relative group">
           <a
-            href="https://linkedin.com/in/wibi-laksono-wijaya-4139672b6"
+            href="https://www.linkedin.com/in/wibi-wijaya-b63404419"
             target="_blank"
             rel="noopener noreferrer"
             className="flex justify-center bg-white hover:bg-gray-300 rounded-full p-2"
@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
         <div className="relative group">
           <a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=wibilaksonowijaya@mail.ugm.ac.id&su=DISKUSI%20DARI%20WEB%20PORTOFOLIO"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=wijayawibilaksono@gmail.com&su=DISKUSI%20DARI%20WEB%20PORTOFOLIO"
             target="_blank"
             rel="noopener noreferrer"
             className="flex justify-center bg-white hover:bg-gray-300 rounded-full p-2"
@@ -71,7 +71,7 @@ export default function Footer() {
         </div>
         <div className="relative group">
           <a
-            href="https://github.com/WibiLaksono"
+            href="https://github.com/Bibiiww"
             target="_blank"
             rel="noopener noreferrer"
             className="flex justify-center bg-white hover:bg-gray-300 rounded-full p-2"
